@@ -39,3 +39,7 @@ The production build runs `theme:build` before `next build`. You can also run `b
 - `scripts/` — repository validation scripts
 
 For the koi project itself, see the [main repository](https://github.com/getkoi/koi).
+
+## Contributing and license
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) and [SECURITY.md](SECURITY.md). The site is released under the [MIT License](LICENSE).
